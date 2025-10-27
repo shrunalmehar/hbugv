@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.header, .footer {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.main-container {
+  display: flex;
+  min-height: 70vh;
+}
+
+.left-sidebar, .right-sidebar {
+  background-color: #888;
+  color: white;
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.content {
+  background-color: #ccc;
+  flex: 3;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+  .left-sidebar, .right-sidebar {
+    order: 0;
+  }
+}
